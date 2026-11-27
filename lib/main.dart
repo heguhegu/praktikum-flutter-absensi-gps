@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'screens/home_attendance_screen.dart';
+import 'services/notification_service.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
